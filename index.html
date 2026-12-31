@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arthur, data and machine learning portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for Anurag, a computer science engineering student. It shows projects, experience, skills and a contact email in a clean green-and-white layout.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7faf7;--ink:#10291f;--soft:#4b6358;--leaf:#1d6b45;--line:#cbdcd0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1c16;--ink:#e8f2ec;--soft:#a5bdb0;--leaf:#79d3a0;--line:#2a4337;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1c16;--ink:#e8f2ec;--soft:#a5bdb0;--leaf:#79d3a0;--line:#2a4337;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Outfit,system-ui,sans-serif}
+main{max-width:52rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(3.5rem,16vw,8rem);line-height:.95;margin:0 0 1rem;color:var(--leaf)}
+h2{font-size:1.6rem;margin:0 0 1rem}
+h3{margin:0;font-size:1.15rem}
+p{margin:.3rem 0 0;color:var(--soft)}
+a{color:var(--leaf)}
+section{border-top:1px solid var(--line);padding:2rem 0}
+article{margin-bottom:1.5rem}
+.lead{font-size:1.3rem;max-width:34rem;color:var(--ink)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.25rem;margin:0}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+h1,h2{font-family:Fraunces,Georgia,serif}
+main{padding-top:1.25rem}
+header{position:relative;overflow:hidden;background:#123d2a;color:#fff;border-radius:2rem 8rem 2rem 2rem;padding:3.5rem 1.75rem 2.5rem!important;margin-bottom:1.5rem}
+header::after{content:"";position:absolute;width:11rem;height:11rem;right:-2rem;bottom:-3rem;background:#c8f26a;border-radius:100% 0;opacity:.9}
+header>*{position:relative;z-index:1}
+header h1{color:#c8f26a;font-size:clamp(3.2rem,15vw,7.5rem)}
+header .lead{color:#fff;max-width:28rem}
+header a{display:inline-block;margin-top:1rem;background:#fff;color:#123d2a;padding:.65rem 1.5rem;border-radius:3rem;font-weight:600;text-decoration:none}
+a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+section{border:0}
+h2{color:var(--leaf);font-size:2rem}
+article{border:1px solid var(--line);border-left:6px solid var(--leaf);border-radius:1rem;padding:1.1rem 1.25rem;margin-bottom:1rem;background:color-mix(in srgb,var(--leaf) 6%,transparent)}
+dl>div{border-top:4px solid var(--leaf);padding-top:.6rem}
+@media(prefers-reduced-motion:no-preference){
+header h1,header p{animation:rise .8s ease both}
+header p{animation-delay:.2s}
+header p+p{animation-delay:.4s}
+header::after{animation:sway 5s ease-in-out infinite alternate}
+article,dl>div{transition:transform .25s}
+article:hover,dl>div:hover{transform:translateY(-4px)}
+@supports (animation-timeline:view()){section{animation:rise both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes sway{to{transform:rotate(18deg) scale(1.12)}}
+</style>
+</head>
+<body>
+<main>
+<header style="padding-bottom:2.5rem">
+<h1>Anurag</h1>
+<p class="lead">Computer Science Engineering student in Punjab, building with data and machine learning.</p>
+<p><a href="mailto:agnihotrianurag2004@outlook.com">Email me</a></p>
+</header>
+<section>
+<h2>Projects</h2>
+<article><h3>Leaf Disease Detection System</h3><p>Built from scratch using MobileNetV2 transfer learning on the PlantVillage dataset (about 39 classes). It uses Groq’s LLM API to write structured disease reports and is deployed with Flask.</p></article>
+<article><h3>Finance analysis project</h3><p>Completed at TechCADD in my second year.</p></article>
+<article><h3>AI video gallery</h3><p>A gallery tool built in HTML.</p></article>
+<article><h3>Study planner and syllabus guide</h3><p>An interactive tool for exam preparation.</p></article>
+</section>
+<section>
+<h2>Experience</h2>
+<article><h3>Industrial training in Python and machine learning</h3><p>24 June to 31 July 2026, 28 training days.</p><p>Covered Python and object-oriented programming, NumPy and Pandas, visualisation with Matplotlib and Seaborn, and data preprocessing.</p><p>Practised regression, classification (including SVM, random forests and gradient boosting), K-Means, PCA, hyperparameter tuning, model evaluation and saving models with Joblib.</p></article>
+<article><h3>Intern, Inphora</h3><p>Third-year internship, with exposure to professional development practices and industry workflows.</p></article>
+</section>
+<section>
+<h2>Skills</h2>
+<dl>
+<div><dt>Data analysis</dt><dd>Python, Pandas, NumPy, SQL, Power BI, Matplotlib, Seaborn</dd></div>
+<div><dt>Machine learning</dt><dd>Scikit-learn, TensorFlow, Keras</dd></div>
+<div><dt>Web</dt><dd>HTML, CSS, JavaScript, PHP</dd></div>
+<div><dt>Programming</dt><dd>C, C++</dd></div>
+</dl>
+</section>
+<section>
+<h2>Education</h2>
+<h3>B.Tech, Computer Science Engineering</h3>
+<p>UIET, Sant Baba Bhag Singh University, Punjab. Expected graduation 2027.</p>
+</section>
+<section>
+<h2>Contact</h2>
+<p><a href="mailto:agnihotrianurag2004@outlook.com">agnihotrianurag2004@outlook.com</a></p>
+</section>
+</main>
+</body>
+</html>
